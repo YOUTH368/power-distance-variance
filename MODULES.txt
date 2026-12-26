@@ -4,3 +4,6 @@ PowerDistanceFactorBridge
 IntervalPowerSigns
 IntervalPowerSlope
 UniformIntervalPotential
+PowerDistanceMeasureScaling
+IntervalPotentialMixture
+LayerCakeRadius

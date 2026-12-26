@@ -1,0 +1,6 @@
+'PowerDistance.pairPower_integrable_of_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairPowerMoment_map_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairPowerVariance_normalized_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairPowerVariance_normalized_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.scalarVariance_pos_of_events' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairPowerVariance_pos_of_events' depends on axioms: [propext, Classical.choice, Quot.sound]
