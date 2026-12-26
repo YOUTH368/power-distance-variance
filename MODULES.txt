@@ -10,3 +10,6 @@ LayerCakeRadius
 PowerDistanceCosEnergy
 PowerDistanceQuadraticEnergy
 PowerDistanceEnergyMixture
+AxialBallPowerProjection
+BallDirectionMoment
+RadialBallPowerPotential

@@ -1,0 +1,4 @@
+'PowerDistance.ballDirectionMoment_eq_of_norm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.ballDirectionMoment_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.ballDirectionMoment_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.ballDirectionMoment_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

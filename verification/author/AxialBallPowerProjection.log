@@ -1,0 +1,6 @@
+'PowerDistance.axialProductBall_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.exists_axial_power_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.ambientBall_projection_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.ambientAxialPowerPotential_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.ambientAxialPowerPotential_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.ambientAxialPowerPotential_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
