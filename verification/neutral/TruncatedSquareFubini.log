@@ -1,0 +1,1 @@
+'PowerDistance.truncSquareMixture_eq_interval_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
