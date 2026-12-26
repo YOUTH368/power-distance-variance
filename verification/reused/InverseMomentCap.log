@@ -1,0 +1,3 @@
+'VarianceMixture.mean_ge_of_inverse_power_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMixture.inverse_power_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMixture.mean_ge_one_of_inverse_power_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

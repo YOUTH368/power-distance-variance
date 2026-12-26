@@ -1,0 +1,7 @@
+'PowerDistance.halflineKernel_scale_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.halflineKernel_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.lowerScalarKernel_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.upperScalarKernel_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.upperScalarKernel_near_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.lowerScalarKernel_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.upperScalarKernel_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

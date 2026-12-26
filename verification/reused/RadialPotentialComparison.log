@@ -1,0 +1,2 @@
+'RadialPotentialComparison.cross_test_le_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialPotentialComparison.centered_objective_compare' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'PowerDistance.halflineKernel_scaled_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.halflineKernel_product_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.halflineKernel_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.halflineKernel_expectation_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]

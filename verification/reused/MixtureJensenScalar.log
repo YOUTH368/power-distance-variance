@@ -1,0 +1,3 @@
+'VarianceMixtureScalar.Jensen_smul_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMixtureScalar.variance_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarianceMixtureScalar.variance_comparison_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

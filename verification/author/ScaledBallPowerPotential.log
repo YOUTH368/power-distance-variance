@@ -1,0 +1,8 @@
+'PowerDistance.powerUnitBallProb_isProbabilityMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.scaledBallPowerPotential_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.scaledBallPowerPotential_sq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.scaledBallPowerPotential_concave_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.scaledBallPowerPotential_convex_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.unitBallPowerPotential_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.scaledBallPowerPotential_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.scaledBallPowerPotential_radius_law_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

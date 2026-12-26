@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **fifteen independently strictly replayed Lean modules (105 named axiom checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **twenty-five independently strictly replayed Lean modules (158 named axiom checks), plus five historical dependency modules (53 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -16,12 +16,19 @@ This release has **fifteen independently strictly replayed Lean modules (105 nam
 - IntervalPotentialMixture: actual nonnegative weighted interval mixtures and Jensen under explicit integrability hypotheses.
 - LayerCakeRadius: exact layer-cake/Fubini identity and potential curvature for polynomial projection densities `(1-z²)^k` (k>0), concave q∈[1,2], convex q≥2.
 
-- PowerDistanceCosEnergy, PowerDistanceQuadraticEnergy, PowerDistanceEnergyMixture: actual product-measure signed energy signs for cosine kernels and their integrable mixtures, including squared differences and equal scalar means for the corrected kernel. These do not yet establish the Fourier representation of the distance-power kernel.
+- PowerDistanceCosEnergy, PowerDistanceQuadraticEnergy, PowerDistanceEnergyMixture: actual product-measure signed energy signs for cosine kernels and their integrable mixtures, including squared differences and equal scalar means for the corrected kernel. These are foundational frequency-kernel steps.
 
 - AxialBallPowerProjection: actual finite-dimensional Haar unit-ball axial projection density and curvature.
 - BallDirectionMoment: positive homogeneous directional absolute-power moment on the actual unit ball.
 - RadialBallPowerPotential: actual unnormalized Haar unit-ball integral `∫ ‖√u e − y‖^q dy`, concave in squared radius u≥0 for real q∈[1,2] and convex for q≥2, all dimensions d≥2, no assumed projection law.
 
-The probability normalization, star-body radius mixture, actual distance-power Fourier kernel representation, general-power variance comparison and sharp geometric stability steps are under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Prior p=1 work is maintained separately and not duplicated here.
+- NormalizedBallPowerPotential, ScaledBallPowerPotential, PowerRadiusLawCross: actual probability-ball potential, rotation/dilation and radial-law cross-moment comparison for q∈[1,2] and 2q∈[2,4]. The cross comparator still requires a supplied radius law, positive integrable scale and four product-integrability hypotheses. Four exact historical p=1 radial-law/Jensen dependency modules are reused and separately counted.
+- PowerDistanceFourierScaling, PowerDistanceFourierConvergence, PowerDistanceFourierFubini, PowerDistanceFourierEnergy: actual positive-half-line Fourier representation and scalar signed power energies. For 0<q<2 the energy of zero-mass probability differences is nonpositive, and for 2<q<4 nonnegative when the projected means agree and quadratic moments are integrable. Actual finite q moments suffice; no Fourier/Fubini premises remain. No ambient-dimensional lift claimed yet.
+
+- ClosedStarPowerRadiusLaw: actual closed star-convex positive-volume set at the origin, contained in the unit ball, dimension≥2; true positive radial scale probability law and both cross-moment inequalities to the matching ball, with radial-law and pair-integrability premises eliminated. ConvexGeometryCore is reused historical geometry (43 checkpoints, separately counted). Not a general measurable-star-body theorem.
+- PowerVolumeMatch: actual equal-volume radius and probability scaling; transfers the unit-ball variance bound with its second-moment identity to an actual geometric moment-ratio bound, assuming the unit-ball variance comparison.
+- PowerDistanceEndpointEnergy: actual scalar q=2 and q=4 signed energy using equal means and finite required moments; q=2 exactly zero, q=4 equals six times the squared second-moment difference.
+
+The full ambient kernel-energy signs, final centroid geometry assembly, general-power variance comparison, and sharp geometric stability steps are under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 
 Sources use MIT; proof exposition uses CC BY 4.0. Lean 4.33.1 and exact Mathlib commit pinned in this repository. With pinned external dependency libraries prepared, run replay.sh with MATHLIB_PACKAGES pointing to their directory. It verifies source and receipt hashes and recompiles each module with warnings as errors in a new clean directory.

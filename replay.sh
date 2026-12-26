@@ -46,11 +46,20 @@ while read -r m; do
   (cd lean; "$LEAN_BIN" -j1 -DElab.async=false -DwarningAsError=true -o "$BUILD_DIR/objects/$m.olean" "$m.lean") > "$BUILD_DIR/logs/$m.log" 2>&1 || {
     cat "$BUILD_DIR/logs/$m.log" >&2; exit 4;
   }
-  cmp "$BUILD_DIR/logs/$m.log" "verification/neutral/$m.log"
-  cmp "$BUILD_DIR/logs/$m.log" "verification/author/$m.log"
+  if grep -Fxq "$m" REUSED_MODULES.txt; then
+    cmp "$BUILD_DIR/logs/$m.log" "verification/reused/$m.log"
+  else
+    cmp "$BUILD_DIR/logs/$m.log" "verification/neutral/$m.log"
+    cmp "$BUILD_DIR/logs/$m.log" "verification/author/$m.log"
+  fi
   python3 - "$BUILD_DIR/logs/$m.log" <<'PY'
 import re,sys
-lines=open(sys.argv[1]).read().splitlines()
+raw=open(sys.argv[1]).read()
+# Lean may wrap axiom lists across lines for qualified names; join only list continuations.
+raw=re.sub(r"(depends on axioms: \[[^\]]*)\n\s+",lambda m:m.group(1)+" ",raw)
+while re.search(r"(depends on axioms: \[[^\]]*)\n\s+",raw):
+    raw=re.sub(r"(depends on axioms: \[[^\]]*)\n\s+",lambda m:m.group(1)+" ",raw)
+lines=raw.splitlines()
 for line in lines:
     if re.fullmatch(r"'[^']+' does not depend on any axioms", line):
         continue

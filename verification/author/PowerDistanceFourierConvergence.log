@@ -1,0 +1,8 @@
+'PowerDistance.halflineKernel_integrable_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.lowerScalarKernel_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.upperScalarKernel_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.halflineKernelIntegral_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.lowerFourierConstant_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.upperFourierConstant_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.lowerFourierRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.upperFourierRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]

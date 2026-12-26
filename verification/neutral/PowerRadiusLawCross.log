@@ -1,0 +1,2 @@
+'PowerDistance.pairPowerCross_ball_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairPowerCross_radius_law' depends on axioms: [propext, Classical.choice, Quot.sound]

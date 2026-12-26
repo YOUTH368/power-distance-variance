@@ -1,0 +1,4 @@
+'PowerDistance.normalizedBallPowerPotential_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.normalizedBallPowerPotential_sq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.normalizedBallPowerPotential_concave_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.normalizedBallPowerPotential_convex_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
