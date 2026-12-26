@@ -51,3 +51,7 @@ CovarianceLocalTransfer
 PowerClosedConvexEquality
 ShiftedScaleIncrement
 ScaleCovarianceDifference
+SharpRadialPotentialSlope
+WeightedRadialPotentialResidual
+LocalPairPotentialBridge
+ActualLocalCovariance

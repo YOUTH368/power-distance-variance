@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **45 independently strictly replayed Lean modules (231 named axiom checks), plus 8 historical dependency modules (93 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **48 independently strictly replayed Lean modules (238 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -46,6 +46,10 @@ This release has **45 independently strictly replayed Lean modules (231 named ax
 - WeightedPotentialResidual and CovarianceLocalTransfer: actual equal-volume set-integral residual bound under pointwise Taylor bounds; exact local covariance coefficient and signed energy correction, explicit error and quantitative near-saturation inequalities. These are conditional analytic/scalar interfaces, not a full sharp geometric stability theorem.
 
 - ShiftedScaleIncrement and ScaleCovarianceDifference: strict scalar scaled increments and actual covariance growth of two shifted positive powers for bounded measurable nonnegative laws with positive-measure unequal independent copies. Shifts may be zero; all positive scales and exponents. Actual geometric ball-law connection is separate.
+
+- WeightedRadialPotentialResidual and LocalPairPotentialBridge: actual equal-volume normalized cross-integral Taylor residual from a supplied ordinary radial boundary derivative, reference radial potential identity, integrability and thin mismatch shell. The exact old slope lemma is reused. This does not as yet verify the derivative for a particular mixed transformed kernel.
+
+- ActualLocalCovariance: exact local covariance expansion for actual pair-observable integrals under the six needed integrability conditions, including the non-discarded product error; quantitative error under explicit moment/residual bounds. No kernel sign, derivative or sharp geometric value is inferred without verification.
 
 The shifted/mixed observable family and sharp geometric stability steps are under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 
