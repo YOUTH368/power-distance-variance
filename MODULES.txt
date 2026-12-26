@@ -48,3 +48,6 @@ TruncatedSquareInterval
 IntervalTaylorTransfer
 WeightedPotentialResidual
 CovarianceLocalTransfer
+PowerClosedConvexEquality
+ShiftedScaleIncrement
+ScaleCovarianceDifference

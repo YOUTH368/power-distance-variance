@@ -1,0 +1,4 @@
+'PowerDistance.shifted_scale_derivative_factor_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shifted_scale_increment_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shifted_scale_increment_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shifted_scale_product_increment_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]

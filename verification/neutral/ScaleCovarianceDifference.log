@@ -1,0 +1,5 @@
+'PowerDistance.covariance_difference_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.covariance_lt_of_diff_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shifted_covariance_strict_of_bounded_nonconstant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

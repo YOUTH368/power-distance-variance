@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **42 independently strictly replayed Lean modules (222 named axiom checks), plus 8 historical dependency modules (93 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **45 independently strictly replayed Lean modules (231 named axiom checks), plus 8 historical dependency modules (93 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -38,11 +38,14 @@ This release has **42 independently strictly replayed Lean modules (222 named ax
 
 - PowerDistanceGaussianFourier, PowerDistanceGaussianEnergy: actual Gaussian Fourier integral and nonnegative signed Gaussian-distance-kernel energy for every positive parameter and arbitrary probability laws on finite-dimensional real inner-product spaces, without moment or equal-mean conditions. This establishes a positive-kernel ingredient, not the shifted/mixed variance theorem.
 
-- PowerBallVariancePositive, PowerClosedStarEquality: actual strict positivity of ball variance for all positive powers; unconditional equal-volume sphere minimum and equality iff agreement almost everywhere for bounded closed centroid-star bodies in d≥2 and p∈[1,2]. Three exact historical moment-deficit dependencies are reused and separately counted. This does not claim literal equality of arbitrary representatives or unbounded/non-star competitors.
+- PowerBallVariancePositive, PowerClosedStarEquality: actual strict positivity of ball variance for all positive powers; unconditional equal-volume sphere minimum and equality iff agreement almost everywhere for bounded closed centroid-star bodies in d≥2 and p∈[1,2]. Three exact historical moment-deficit dependencies are reused and separately counted. For general star-shaped sets this does not claim literal equality of arbitrary representatives or unbounded/non-star competitors.
+- PowerClosedConvexEquality: the actual pure-power minimum has equality if and only if the closed bounded positive-volume centered convex body is literally the equal-volume ball, d≥2, p∈[1,2], with no analytic hypotheses.
 - TruncatedSquareSlope, TruncatedSquarePrimitive, TruncatedSquareInterval: actual convexity on u≥0 of the centered interval average of (max(|√u−y|−c,0))², for every interval half-width l>0 and c≥0. The endpoint u=0 is included; the full shifted/mixed ball kernel curvature theorem remains separate.
 
 - IntervalTaylorTransfer: actual Bochner mixtures of centered truncated-square interval averages and affine plus/minus these mixtures give convex/concave centered interval means under explicitly provided integral representations.
 - WeightedPotentialResidual and CovarianceLocalTransfer: actual equal-volume set-integral residual bound under pointwise Taylor bounds; exact local covariance coefficient and signed energy correction, explicit error and quantitative near-saturation inequalities. These are conditional analytic/scalar interfaces, not a full sharp geometric stability theorem.
+
+- ShiftedScaleIncrement and ScaleCovarianceDifference: strict scalar scaled increments and actual covariance growth of two shifted positive powers for bounded measurable nonnegative laws with positive-measure unequal independent copies. Shifts may be zero; all positive scales and exponents. Actual geometric ball-law connection is separate.
 
 The shifted/mixed observable family and sharp geometric stability steps are under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 
