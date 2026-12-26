@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **nine independently strictly replayed Lean modules (71 named axiom checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **twelve independently strictly replayed Lean modules (85 named axiom checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -16,6 +16,8 @@ This release has **nine independently strictly replayed Lean modules (71 named a
 - IntervalPotentialMixture: actual nonnegative weighted interval mixtures and Jensen under explicit integrability hypotheses.
 - LayerCakeRadius: exact layer-cake/Fubini identity and potential curvature for polynomial projection densities `(1-z²)^k` (k>0), concave q∈[1,2], convex q≥2.
 
-The ambient-ball projection identification, general-power geometric and kernel-energy steps are under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Prior p=1 work is maintained separately and not duplicated here.
+- PowerDistanceCosEnergy, PowerDistanceQuadraticEnergy, PowerDistanceEnergyMixture: actual product-measure signed energy signs for cosine kernels and their integrable mixtures, including squared differences and equal scalar means for the corrected kernel. These do not yet establish the Fourier representation of the distance-power kernel.
+
+The ambient-ball projection identification, actual distance-power kernel representation, and general-power geometric steps are under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Prior p=1 work is maintained separately and not duplicated here.
 
 Sources use MIT; proof exposition uses CC BY 4.0. Lean 4.33.1 and exact Mathlib commit pinned in this repository. With pinned external dependency libraries prepared, run replay.sh with MATHLIB_PACKAGES pointing to their directory. It verifies source and receipt hashes and recompiles each module with warnings as errors in a new clean directory.

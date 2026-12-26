@@ -1,0 +1,5 @@
+'PowerDistance.quadDiff_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.quadDiff_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.signedQuadEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.highCosKernel_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.signedHighCosEnergy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]

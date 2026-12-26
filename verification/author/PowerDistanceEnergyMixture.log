@@ -1,0 +1,5 @@
+'PowerDistance.signedEnergy_integral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.signedEnergy_mixture_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.signedEnergy_mixture_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.signedLowCosMixture_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.signedHighCosMixture_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]

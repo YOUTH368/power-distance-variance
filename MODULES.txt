@@ -7,3 +7,6 @@ UniformIntervalPotential
 PowerDistanceMeasureScaling
 IntervalPotentialMixture
 LayerCakeRadius
+PowerDistanceCosEnergy
+PowerDistanceQuadraticEnergy
+PowerDistanceEnergyMixture

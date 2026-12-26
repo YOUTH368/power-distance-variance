@@ -1,0 +1,4 @@
+'PowerDistance.cosDiff_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.cosDiff_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.signedCosEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.signedLowCosEnergy_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
