@@ -1,0 +1,6 @@
+'PowerDistance.pairObservableCross_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairObservableCross_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairObservableCross_add_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairObservableEnergy_cancel_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairObservableCross_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairObservableEnergy_mismatch_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
