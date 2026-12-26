@@ -1,0 +1,50 @@
+'ConvexDistancePolar.centered_starBody_variance_secondMoment_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.centered_secondMoment_map_affinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.closedConvex_variance_secondMoment_ge_centroid_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.convex_finiteVolume_variance_secondMoment_ge_centroid_ball_of_sameMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.setIntegral_le_of_equal_measure_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.setIntegral_sub_ge_of_two_shell_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.distanceSecondMoment_sub_ge_concentric_shells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.concentric_annuli_mass_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.integral_norm_sq_closedBall_center_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.integral_dist_sq_closedBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.two_shell_neg_power_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.two_shell_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.haar_dist_secondMoment_deficit_ge_twoShell_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.haarUniform_dist_sq_eq_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.haarUniform_closedBall_dist_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.haarUniform_dist_secondMoment_deficit_ge_twoShell_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.haarPairDistanceVariance_closedBall_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.variance_gap_of_cross_moment_and_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.haarPairDistanceVariance_deficit_of_cross_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.measurable_convex_centroid_ball_variance_quadratic_deficit_of_sameMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.convex_centroid_ball_variance_quadratic_deficit_of_sameMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.actual_convex_centroid_ball_variance_quadratic_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

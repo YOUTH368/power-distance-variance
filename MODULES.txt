@@ -37,3 +37,11 @@ PowerDistanceClosedStarFinal
 TransformedPairCovariance
 PowerDistanceGaussianFourier
 PowerDistanceGaussianEnergy
+BandBase
+ActualStrongRadiusComparison
+ConvexVarianceStability
+PowerBallVariancePositive
+PowerClosedStarEquality
+TruncatedSquareSlope
+TruncatedSquarePrimitive
+TruncatedSquareInterval

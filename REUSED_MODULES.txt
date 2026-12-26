@@ -3,3 +3,6 @@ MixtureJensenScalar
 RadialLawFubini
 RadialPotentialComparison
 ConvexGeometryCore
+BandBase
+ActualStrongRadiusComparison
+ConvexVarianceStability

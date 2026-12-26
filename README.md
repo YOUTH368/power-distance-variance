@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **34 independently strictly replayed Lean modules (192 named axiom checks), plus five historical dependency modules (53 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **39 independently strictly replayed Lean modules (210 named axiom checks), plus eight historical dependency modules (93 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -38,6 +38,9 @@ This release has **34 independently strictly replayed Lean modules (192 named ax
 
 - PowerDistanceGaussianFourier, PowerDistanceGaussianEnergy: actual Gaussian Fourier integral and nonnegative signed Gaussian-distance-kernel energy for every positive parameter and arbitrary probability laws on finite-dimensional real inner-product spaces, without moment or equal-mean conditions. This establishes a positive-kernel ingredient, not the shifted/mixed variance theorem.
 
-The shifted/mixed observable family, general equality classification and sharp geometric stability steps are under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
+- PowerBallVariancePositive, PowerClosedStarEquality: actual strict positivity of ball variance for all positive powers; unconditional equal-volume sphere minimum and equality iff agreement almost everywhere for bounded closed centroid-star bodies in d≥2 and p∈[1,2]. Three exact historical moment-deficit dependencies are reused and separately counted. This does not claim literal equality of arbitrary representatives or unbounded/non-star competitors.
+- TruncatedSquareSlope, TruncatedSquarePrimitive, TruncatedSquareInterval: actual convexity on u≥0 of the centered interval average of (max(|√u−y|−c,0))², for every interval half-width l>0 and c≥0. The endpoint u=0 is included; the full shifted/mixed ball kernel curvature theorem remains separate.
+
+The shifted/mixed observable family and sharp geometric stability steps are under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 
 Sources use MIT; proof exposition uses CC BY 4.0. Lean 4.33.1 and exact Mathlib commit pinned in this repository. With pinned external dependency libraries prepared, run replay.sh with MATHLIB_PACKAGES pointing to their directory. It verifies source and receipt hashes and recompiles each module with warnings as errors in a new clean directory.

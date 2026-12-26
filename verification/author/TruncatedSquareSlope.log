@@ -1,0 +1,6 @@
+'PowerDistance.truncatedSlope_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.truncatedSlope_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.truncatedSlope_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.truncatedSlope_middle_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.truncatedSlope_high_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.truncatedSlope_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

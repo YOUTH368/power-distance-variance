@@ -1,0 +1,3 @@
+'PowerDistance.unitBallProb_subball_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.powerUnitBall_variance_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.powerBall_variance_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

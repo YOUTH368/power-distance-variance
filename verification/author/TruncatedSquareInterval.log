@@ -1,0 +1,4 @@
+'PowerDistance.truncSquarePotential_eq_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.truncSquarePotential_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.truncSquarePotential_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.truncSquareExpectation_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
