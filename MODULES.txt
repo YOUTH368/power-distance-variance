@@ -62,3 +62,4 @@ TruncatedSquareFubini
 EvenTruncatedTaylor
 WeightedTruncatedMean
 NormalizedPairMismatch
+EvenIntervalCurvature

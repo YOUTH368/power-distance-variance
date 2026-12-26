@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **55 independently strictly replayed Lean modules (277 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **56 independently strictly replayed Lean modules (281 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -54,10 +54,12 @@ This release has **55 independently strictly replayed Lean modules (277 named ax
 - PowerDistanceShiftedLaplaceGroup: actual Laplace representations and signed-energy signs for shifted single power kernels with the explicitly stated moment integrability and (for q∈(1,2)) zero shifted-square energy; reciprocal Gaussian-Laplace kernels have nonnegative energy, and reciprocal product kernels have nonnegative energy with zero squared-distance energy. This is the actual single-kernel/Stieltjes building block, not yet a mixed observable product representation.
 - PairObservableMismatchEnergy: actual common-measure cancellation and quadratic bound |E|≤4Cδ² when the excess and missing laws have equal mass δ and the dominating product kernel is bounded by C and integrable. The link to normalized-set decomposition remains separate at this endpoint.
 
-- TaylorThirdIdentity, TruncatedSquareFubini, EvenTruncatedTaylor: actual third-order integral Taylor identity for global C³ functions with zero first derivative at zero; exact even truncated-square representation on |x|≤R; actual interval/Fubini exchange under joint integrability. The full signed curvature criterion is assembled separately.
+- TaylorThirdIdentity, TruncatedSquareFubini, EvenTruncatedTaylor: actual third-order integral Taylor identity for global C³ functions with zero first derivative at zero; exact even truncated-square representation on |x|≤R; actual interval/Fubini exchange under joint integrability. The full signed curvature criterion is in EvenIntervalCurvature.
 
 - WeightedTruncatedMean: actual convexity for continuous nonnegative weights on finite truncation intervals, with compact product integrability and weighted Fubini proved rather than assumed.
 - NormalizedPairMismatch: actual |E|≤4Cδ² for normalized equal-positive-finite-volume restrictions of measurable sets, δ the one-sided relative mismatch mass. Integrability and almost-everywhere kernel bound on the normalized union product are explicit hypotheses.
+
+- EvenIntervalCurvature: actual centered-interval average of any global even C³ function, as a function of squared radius u≥0, is convex if the third derivative is nonnegative on the nonnegative half-line and concave for the opposite sign. The first derivative at zero is separately proved zero for even functions. Taylor identity, integrability, finite weighted Fubini, and Jensen are all proved. Shifted-product derivative signs and higher-dimensional transverse integration remain to be connected.
 
 The shifted/mixed observable family and sharp geometric stability steps are under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 

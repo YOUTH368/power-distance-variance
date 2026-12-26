@@ -1,0 +1,4 @@
+'PowerDistance.even_first_derivative_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.even_interval_concave_of_third_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.centeredIntervalMean_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.even_interval_convex_of_third_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
