@@ -1,0 +1,7 @@
+'PowerDistance.covarianceIncrement_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.covarianceEnergyCorrection_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.covarianceIncrement_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.covarianceLocal_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.sharpTransfer_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.sharpTransfer_moment_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.sharpTransfer_energy_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

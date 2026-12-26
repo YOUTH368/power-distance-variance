@@ -1,0 +1,2 @@
+'PowerDistance.setIntegral_diff_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.weightedPotentialResidual' depends on axioms: [propext, Classical.choice, Quot.sound]

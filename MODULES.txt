@@ -45,3 +45,6 @@ PowerClosedStarEquality
 TruncatedSquareSlope
 TruncatedSquarePrimitive
 TruncatedSquareInterval
+IntervalTaylorTransfer
+WeightedPotentialResidual
+CovarianceLocalTransfer
