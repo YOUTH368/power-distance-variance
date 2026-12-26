@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **twenty-five independently strictly replayed Lean modules (158 named axiom checks), plus five historical dependency modules (53 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **31 independently strictly replayed Lean modules (177 named axiom checks), plus five historical dependency modules (53 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -29,6 +29,11 @@ This release has **twenty-five independently strictly replayed Lean modules (158
 - PowerVolumeMatch: actual equal-volume radius and probability scaling; transfers the unit-ball variance bound with its second-moment identity to an actual geometric moment-ratio bound, assuming the unit-ball variance comparison.
 - PowerDistanceEndpointEnergy: actual scalar q=2 and q=4 signed energy using equal means and finite required moments; q=2 exactly zero, q=4 equals six times the squared second-moment difference.
 
-The full ambient kernel-energy signs, final centroid geometry assembly, general-power variance comparison, and sharp geometric stability steps are under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
+- PowerDistanceBallDirectionalEnergy, PowerDistanceAmbientEnergy, PowerDistanceAmbientEndpoint: actual finite dimensional (d≥2) real inner-product-space norm signed energy signs, using joint Haar directional integrability/Fubini and the scalar energy endpoints under genuine finite moment and directional equal mean conditions.
+- ClosedStarPowerVariance, BoundedClosedStarPowerVariance: actual equal-volume moment-ratio bound for positive-volume bounded closed centered star-convex bodies in arbitrary finite radius, conditional only on explicit bounded-centered energy signs.
+
+- PowerDistanceClosedStarFinal: discharges the sole signed-energy premise using genuine finite moments and zero centroids. The actual closed bounded centroid-star body theorem for d≥2 and all p∈[1,2] gives the equal-volume ball variance strengthened by the p-th power of the centered second moment ratio. It is unconditional within these precise geometric hypotheses. No equality uniqueness, arbitrary measurable star domains, shifted/mixed observables, or sharp stability claims are included in this Lean endpoint.
+
+The shifted/mixed observable family, general equality classification and sharp geometric stability steps are under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 
 Sources use MIT; proof exposition uses CC BY 4.0. Lean 4.33.1 and exact Mathlib commit pinned in this repository. With pinned external dependency libraries prepared, run replay.sh with MATHLIB_PACKAGES pointing to their directory. It verifies source and receipt hashes and recompiles each module with warnings as errors in a new clean directory.

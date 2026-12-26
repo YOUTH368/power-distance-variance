@@ -1,0 +1,5 @@
+'PowerDistance.boundedLaw_variance_map_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.secondMoment_map_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.bounded_closedStarBody_power_variance_of_energy_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

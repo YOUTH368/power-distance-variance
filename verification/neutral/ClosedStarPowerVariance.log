@@ -1,0 +1,1 @@
+'PowerDistance.closedStarBody_power_variance_of_energy_signs' depends on axioms: [propext, Classical.choice, Quot.sound]

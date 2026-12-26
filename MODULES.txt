@@ -28,3 +28,9 @@ ConvexGeometryCore
 ClosedStarPowerRadiusLaw
 PowerVolumeMatch
 PowerDistanceEndpointEnergy
+PowerDistanceBallDirectionalEnergy
+PowerDistanceAmbientEnergy
+PowerDistanceAmbientEndpoint
+ClosedStarPowerVariance
+BoundedClosedStarPowerVariance
+PowerDistanceClosedStarFinal

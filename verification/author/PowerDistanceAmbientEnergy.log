@@ -1,0 +1,3 @@
+'PowerDistance.ambientEnergy_directional_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.ambientPowerEnergy_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.ambientPowerEnergy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]

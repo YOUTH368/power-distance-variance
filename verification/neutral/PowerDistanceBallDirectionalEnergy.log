@@ -1,0 +1,5 @@
+'PowerDistance.directionalPowerKernel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.directionalPowerKernel_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.ballDirectional_product_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.ballDirectional_expectation_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.ballDirectional_expectation_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
