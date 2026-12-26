@@ -1,0 +1,7 @@
+'PowerDistance.absPowerPrimitive_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.uniformIntervalPotential_eq_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.uniformIntervalPotential_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.uniformIntervalPotential_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.uniformIntervalPotential_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.uniformIntervalExpectation_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.uniformIntervalExpectation_convex' depends on axioms: [propext, Classical.choice, Quot.sound]

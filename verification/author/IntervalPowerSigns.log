@@ -1,0 +1,6 @@
+'PowerDistance.exteriorNumerator_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.exteriorNumerator_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.symmetric_dilation_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.symmetric_dilation_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.symmetric_rpow_nonincreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.symmetric_rpow_nondecreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
