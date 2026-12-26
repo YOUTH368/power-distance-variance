@@ -1,0 +1,5 @@
+'PowerDistance.gaussianCos_product_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.gaussianCos_expectation_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.gaussianCos_expectation_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.gaussianCos_signedEnergy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.gaussianNorm_signedEnergy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]

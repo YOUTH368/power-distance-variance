@@ -35,3 +35,5 @@ ClosedStarPowerVariance
 BoundedClosedStarPowerVariance
 PowerDistanceClosedStarFinal
 TransformedPairCovariance
+PowerDistanceGaussianFourier
+PowerDistanceGaussianEnergy

@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **32 independently strictly replayed Lean modules (184 named axiom checks), plus five historical dependency modules (53 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **34 independently strictly replayed Lean modules (192 named axiom checks), plus five historical dependency modules (53 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -35,6 +35,8 @@ This release has **32 independently strictly replayed Lean modules (184 named ax
 - PowerDistanceClosedStarFinal: discharges the sole signed-energy premise using genuine finite moments and zero centroids. The actual closed bounded centroid-star body theorem for d≥2 and all p∈[1,2] gives the equal-volume ball variance strengthened by the p-th power of the centered second moment ratio. It is unconditional within these precise geometric hypotheses. No equality uniqueness, arbitrary measurable star domains, shifted/mixed observables, or sharp stability claims are included in this Lean endpoint.
 
 - TransformedPairCovariance: actual probability pair-observable mixed covariance identities and comparison for nonnegative transforms under explicit cross-moment, integrability and signed-energy hypotheses. This is the general bridge for mixtures, not an unconditional shifted-observable theorem.
+
+- PowerDistanceGaussianFourier, PowerDistanceGaussianEnergy: actual Gaussian Fourier integral and nonnegative signed Gaussian-distance-kernel energy for every positive parameter and arbitrary probability laws on finite-dimensional real inner-product spaces, without moment or equal-mean conditions. This establishes a positive-kernel ingredient, not the shifted/mixed variance theorem.
 
 The shifted/mixed observable family, general equality classification and sharp geometric stability steps are under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 
