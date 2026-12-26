@@ -34,3 +34,4 @@ PowerDistanceAmbientEndpoint
 ClosedStarPowerVariance
 BoundedClosedStarPowerVariance
 PowerDistanceClosedStarFinal
+TransformedPairCovariance

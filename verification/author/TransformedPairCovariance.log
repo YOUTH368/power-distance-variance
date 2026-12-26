@@ -1,0 +1,7 @@
+'PowerDistance.momentCovariance_sub_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.momentCovariance_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.momentCovariance_compare_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.integral_centered_product_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairObservableMoment_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairObservableCovariance_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairObservableCovariance_compare_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
