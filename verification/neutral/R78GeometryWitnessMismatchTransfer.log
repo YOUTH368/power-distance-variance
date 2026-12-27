@@ -1,0 +1,6 @@
+'ConvexDistancePolar.actual_raw_witness_moment_mismatch_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolar.actual_symmetric_raw_witness_moment_mismatch_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

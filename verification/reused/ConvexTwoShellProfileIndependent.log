@@ -1,0 +1,20 @@
+'ConvexDistancePolarProfileRaw.setIntegral_le_of_equal_measure_exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolarProfileRaw.setIntegral_sub_ge_of_two_shell_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolarProfileRaw.distanceSecondMoment_sub_ge_concentric_shells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolarProfileRaw.concentric_annuli_mass_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolarProfileRaw.integral_norm_sq_closedBall_center_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolarProfileRaw.integral_dist_sq_closedBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolarProfileRaw.haar_dist_secondMoment_deficit_ge_twoShell_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConvexDistancePolarProfileRaw.haarUniform_dist_secondMoment_deficit_ge_twoShell_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

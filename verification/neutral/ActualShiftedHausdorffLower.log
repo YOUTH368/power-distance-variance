@@ -1,0 +1,3 @@
+'PowerDistance.actualShiftedHausdorffLower_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualShiftedHausdorffLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualShiftedSymmetricHausdorffLower' depends on axioms: [propext, Classical.choice, Quot.sound]

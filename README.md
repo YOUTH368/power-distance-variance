@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **117 independently strictly replayed Lean modules (478 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **126 independently strictly replayed Lean modules (499 named axiom checks), plus 84 historical dependency modules (278 checks)**. The global mixture theorem and the fixed-pair sharp local Hausdorff theorem are verified. The full mixed-measure local stability and relative-volume matching witnesses remain in progress.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -123,6 +123,9 @@ This release has **117 independently strictly replayed Lean modules (478 named a
 
 - ActualShiftedUnitGlobalDeficit: exact unit-radius specialization of the global quantitative covariance theorem, Δ≥[C_B/Q_B]G with positive coefficient, for actual bounded closed centroid-star bodies of unit-ball volume. Radius matching is proved via Haar volume scaling.
 
-The two sharp stability laws and saturation witnesses remain under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
+- **ActualShiftedHausdorffLower, ActualShiftedGeometryWitness and ActualShiftedBoundaryPositive:** sharp local Hausdorff covariance stability for the actual fixed shifted pair (therefore also variance for a single transform). For centered equal-volume bounded closed convex bodies approaching the unit ball, the infimal leading covariance deficit divided by Hausdorff height raised to (d+3)/2 is exactly k D_d, and exactly 2 k D_d under central symmetry. The lower bound, actual matching normalized convex constructions, and strictly positive k are all independently strictly verified. The explicit geometric coefficient D_d is the calibrated cone coefficient. No residual analytic positive-sign assumption remains, and this theorem does not yet include the arbitrary finite parameter mixture's sharp local constants.
+- **ActualShiftedSharpLowerLaws:** actual unconditional lower endpoints in both sharp Hausdorff classes and the relative-volume bound Δ≥(4k/d−ε)δ² for actual centered star bodies in a sufficiently thin concentric shell. The concrete Hausdorff matching witnesses are proved above; the relative-volume upper construction remains separate.
+
+The full arbitrary-mixture local sharp stability and the relative-volume saturation witness remain under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 
 Sources use MIT; proof exposition uses CC BY 4.0. Lean 4.33.1 and exact Mathlib commit pinned in this repository. With pinned external dependency libraries prepared, run replay.sh with MATHLIB_PACKAGES pointing to their directory. It verifies source and receipt hashes and recompiles each module with warnings as errors in a new clean directory.

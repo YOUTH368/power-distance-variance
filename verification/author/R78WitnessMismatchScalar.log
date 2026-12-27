@@ -1,0 +1,2 @@
+'ConvexDistancePolar.geometrySymmMismatch_eq_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.geometry_mismatch_square_negligible' depends on axioms: [propext, Classical.choice, Quot.sound]

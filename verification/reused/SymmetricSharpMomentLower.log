@@ -1,0 +1,4 @@
+'SharpMomentGeometry.symmetric_outward_moment_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.symmetric_convex_sharp_moment_lower_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

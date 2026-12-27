@@ -1,0 +1,4 @@
+'PowerDistance.actualOutwardCoefficient_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualShiftedHausdorffWitness_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualShiftedHausdorffWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualShiftedSymmetricHausdorffWitness' depends on axioms: [propext, Classical.choice, Quot.sound]

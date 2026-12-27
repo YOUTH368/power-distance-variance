@@ -1,0 +1,4 @@
+'ConvexDistancePolar.normalized_moment_defect_eq_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.normalized_moment_defect_ge_weighted_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

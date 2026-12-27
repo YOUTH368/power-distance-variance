@@ -1,0 +1,2 @@
+'OutwardTopGraph.eventually_symmetricConeWitness_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.coneWitness_nonpos_eq_ball' depends on axioms: [propext, Classical.choice, Quot.sound]

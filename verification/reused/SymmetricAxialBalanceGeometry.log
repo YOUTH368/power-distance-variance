@@ -1,0 +1,6 @@
+'OutwardTopGraph.convex_vertical_segment_from_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.convex_axialBalancedBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.axialBalancedBody_neg_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.axialBalancedBody_mem_of_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.axialBalancedBody_ball_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.compact_axialBalancedBody' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'SharpMomentGeometry.sharp_geometry_quadratic_mismatch_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.sharp_geometry_symmetric_quadratic_mismatch_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

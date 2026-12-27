@@ -1,0 +1,2 @@
+'OutwardTopGraph.canonicalAxisCoordinates_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.ambient_apex_transport_of_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]

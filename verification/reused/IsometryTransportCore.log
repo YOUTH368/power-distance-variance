@@ -1,0 +1,3 @@
+'ConvexDistancePolar.modelIsometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.normalizedVolume_map_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexDistancePolar.pairDistanceVariance_map_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
