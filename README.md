@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **61 independently strictly replayed Lean modules (308 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **68 independently strictly replayed Lean modules (334 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -66,6 +66,12 @@ This release has **61 independently strictly replayed Lean modules (308 named ax
 - RadialMomentTaylor: exact local real-power quadratic Taylor coefficient q(q−1)/2 with an arbitrary error ε(x−1)² uniformly in a sufficiently small neighborhood of 1. The relative-volume sharp law still needs its geometric and analytic integration.
 
 - ShiftedMixedSliceSign: actual even C³ transverse slices and exact nonnegative third derivative for products of two centered shifted powers, a,b≥0, common transverse C>0, p,q∈[1/2,1], x≥0. The centered interval and full transverse ball integrations are still separate at this endpoint.
+
+- ShiftedSliceIntervalCurvature: actual shifted single/mixed centered interval averages are concave/convex in squared radius respectively, common transverse C>0, a,b≥0, p,q∈[1/2,1], half-width l>0, with no remaining derivative or integration premise.
+- AxialBallTransverse: actual product-ball Fubini and interval cross-sections, zero outside and on the transverse boundary; this module is a geometric integration bridge.
+- PositiveKernelMixture and InversePowerEnergy: actual positive-mixture energy preservation with aggregate integrability, and actual inverse-power kernel energy for D²(D+c)^(-q), D=distance², 0≤q≤1, c≥0, with squared/quartic moment integrability, zero quadratic energy and nonnegative quartic energy.
+- BoundedShiftedKernelSigns: actual bounded centroid-zero probability laws in d≥2 give the low signed-energy sign of the centered shifted power (a+dist²)^(p/2)−a^(p/2), a≥0, p∈[1,2], without additional moment-integrability or zero-quadratic-energy premises.
+- RadialMomentIntegral and RelativeVolumeMoment: the actual probability radial density g with unit mean and explicit integrability and uniform local closeness yields |G−D/d|≤εD and G≥(4/d−4ε)δ² for 0<ε≤1/d, D=E(g−1)² and δ=E|g−1|/2, G=d/(d+2)(E g^(1+2/d)−1). Exact L1/L2 saturation residual is proved. Geometric identification and sharp upper witness still separate.
 
 The shifted/mixed observable family and sharp geometric stability steps are under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 

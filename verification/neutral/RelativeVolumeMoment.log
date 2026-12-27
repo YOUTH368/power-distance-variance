@@ -1,0 +1,2 @@
+'PowerDistance.relativeVolume_taylor_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.relativeVolume_radialMoment_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

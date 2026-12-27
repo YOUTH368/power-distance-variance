@@ -68,3 +68,10 @@ FeynmanScalar
 RadialMomentTaylor
 StieltjesScalar
 ShiftedMixedSliceSign
+ShiftedSliceIntervalCurvature
+PositiveKernelMixture
+RadialMomentIntegral
+RelativeVolumeMoment
+InversePowerEnergy
+AxialBallTransverse
+BoundedShiftedKernelSigns

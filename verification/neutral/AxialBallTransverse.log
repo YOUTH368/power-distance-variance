@@ -1,0 +1,7 @@
+'PowerDistance.axialProductBall_indicator_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.axialTransverseIntegral_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.axialProductBall_transverse_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.axialProductBall_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.axialTransverseIntegral_eq_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.axialTransverseIntegral_zero_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.axialTransverseIntegral_zero_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
