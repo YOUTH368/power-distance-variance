@@ -291,3 +291,5 @@ AngularMismatchTestBridge
 AngularMismatchWeakBridge
 AngularMismatchPureBridge
 ActualAngularSaturationIff
+SphereContinuousExtension
+ActualConvexAngularSaturation
