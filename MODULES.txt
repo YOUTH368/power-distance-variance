@@ -123,3 +123,4 @@ ActualShiftedRelativeVolumeLower
 UniformShiftedCovarianceBounds
 UniformShiftedCovarianceExpansion
 ActualSharpWitnessTransfer
+ActualShiftedUnitGlobalDeficit

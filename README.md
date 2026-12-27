@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **116 independently strictly replayed Lean modules (477 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **117 independently strictly replayed Lean modules (478 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -120,6 +120,8 @@ This release has **116 independently strictly replayed Lean modules (477 named a
 - **UniformShiftedCovarianceExpansion:** the true pair covariance local expansion Δ=kG+E+o(G) now holds with one common shell threshold for all shifts and exponents depending continuously on an arbitrary compact metric parameter family. This is the actual parameter-uniform theorem (not just bounded parameters separately), discharging integrability and all Taylor and energy bounds. Integration of the uniform local expansion against arbitrary finite parameter measures, coefficient positivity and matching geometric saturation remain separate.
 
 - ActualSharpWitnessTransfer: actual correction is bounded in absolute value by Cδ² on bounded measurable equal-volume sets within radius 2. For closed equal-volume families approaching a thin concentric shell, G/w→c and δ²/w→0, w>0 eventually, the actual covariance quotient Δ/w→kc. This analytic bridge does not yet supply the concrete sharp geometric witnesses.
+
+- ActualShiftedUnitGlobalDeficit: exact unit-radius specialization of the global quantitative covariance theorem, Δ≥[C_B/Q_B]G with positive coefficient, for actual bounded closed centroid-star bodies of unit-ball volume. Radius matching is proved via Haar volume scaling.
 
 The two sharp stability laws and saturation witnesses remain under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 
