@@ -1,0 +1,1 @@
+'PowerDistance.uniformActualShiftedLocalCovariance_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
