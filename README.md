@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **90 independently strictly replayed Lean modules (412 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **93 independently strictly replayed Lean modules (424 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -91,11 +91,13 @@ This release has **90 independently strictly replayed Lean modules (412 named ax
 - ObservableMixture: exact variance identity for jointly measurable uniformly bounded observable families on a probability space and a finite parameter measure, expressed as the double integral of actual centered covariances. Integrability and all Fubini steps are proved, including the updated obsCov_integrable theorem; the prior one-check version is preserved in commit 3b6899ad12edbab584e1e7131803aafb66e8bc1b.
 
 - LocalMomentIncrementControl: actual moment increment and covariance lower bound under explicit boundary residual, mismatch energy, and signed-energy hypotheses.
-- ShiftedBoundaryDerivative: actual pointwise first derivative of a shifted distance power and uniform scalar domination on bounded positive-base arguments, p∈[1/2,1] in the squared-distance exponent convention. Differentiation under the ball integral remains separate.
+- ShiftedBoundaryDerivative: actual pointwise first derivative of a shifted distance power and uniform scalar domination on bounded positive-base arguments, p∈[1/2,1] in the squared-distance exponent convention. Differentiation under the ball integral is in the following three modules.
 
 - ShiftedMixture: actual arbitrary finite parameter measure on the compact rectangle [0,L]×[1,2] (L≥0), exact variance of the centered shifted-distance mixture as double-integrated pair covariance on a bounded pair-distance law, all joint integrability derived from measurable clipped observables and almost everywhere equality.
 
 - **ShiftedMixtureMinimum:** the full actual global minimum and equality characterization for **every finite nonzero positive parameter measure λ on [0,L]×[1,2]**, L≥0, including non-atomic measures. For F(r)=∫[(a+r²)^(p/2)−a^(p/2)] dλ(a,p), the normalized-volume pair-distance variance is minimized by the equal-volume centered ball for any bounded closed positive-volume centroid-zero star body in d≥2. Equality iff a.e. agreement with the ball, or literal equality for closed centered convex bodies. Actual compact-mixture integrability, Fubini, covariance averaging and strict positivity for nonzero parameter mass are proved. No unresolved analytic or radial law assumptions remain.
+
+- ShiftedBallBoundaryDerivative, ShiftedMixedBoundaryDerivative, ShiftedNormalizedBoundaryDerivative: actual ordinary differentiation under raw and normalized centered-ball integrals for single shifted powers and mixed products at every real radial position (including the boundary), d≥2, arbitrary positive radius and a,b≥0, α,β∈[1/2,1]. The axial null set and local derivative domination handle zero shifts and endpoint powers. Exact normalized derivative equals the actual integral of the derivative kernel; no residual differentiability premise.
 
 The two sharp stability laws and saturation witnesses remain under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 

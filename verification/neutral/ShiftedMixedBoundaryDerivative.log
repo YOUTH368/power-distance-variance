@@ -1,0 +1,4 @@
+'PowerDistance.mixedBoundaryDeriv_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedSquaredProfile_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.mixedBoundaryDeriv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.mixedRawBallPotential_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]

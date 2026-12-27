@@ -1,0 +1,5 @@
+'PowerDistance.ae_off_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.axis_base_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.boundary_base_local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedBoundaryDeriv_aeMeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedRawBallPotential_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
