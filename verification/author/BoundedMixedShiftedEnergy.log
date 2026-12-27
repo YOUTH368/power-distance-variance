@@ -1,0 +1,2 @@
+'PowerDistance.boundedCentered_shiftedMixedProduct_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.boundedCentered_shiftedPair_energySigns' depends on axioms: [propext, Classical.choice, Quot.sound]

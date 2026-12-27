@@ -1,0 +1,8 @@
+'PowerDistance.scaledSquaredBallPotential_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.scaledSquaredBallPotential_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedSquaredProfile_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.scaled_sqrt_distance_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.scaledShiftedBallPotential_sq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.scaledMixedBallPotential_sq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.scaledShiftedBallPotential_concave_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.scaledMixedBallPotential_convex_sq' depends on axioms: [propext, Classical.choice, Quot.sound]

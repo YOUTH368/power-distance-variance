@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **75 independently strictly replayed Lean modules (369 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **77 independently strictly replayed Lean modules (379 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -77,8 +77,11 @@ This release has **75 independently strictly replayed Lean modules (369 named ax
 - ActualBallScaleCovariance: genuine covariance for shifted positive powers of pair-distance squared on normalized positive-radius centered balls is strictly increasing in squared radius, for d≥1 and arbitrary positive exponents and nonnegative shifts. Nonconstant actual squared-distance law and unequal independent-copy event are proved.
 - ShiftedProductScalar: exact FTC positive two-parameter integral representation for the scalar product of shifted powers centered at zero, with integrability and endpoints for a,b,z≥0 and α,β∈(0,1]. The actual mixed signed-energy combination is in ShiftedMixedProductEnergy.
 
-- MixedInverseEnergy and ShiftedMixedProductEnergy: actual nonnegative signed energy of the mixed product [(a+D)^α−a^α][(b+D)^β−b^β], D=distance², a,b≥0, α,β∈[1/2,1]. Requires explicitly the six squared/quartic product integrabilities, zero signed D energy and nonnegative signed D² energy. All positive integral representations and Fubini are proved. Bounded centered law discharge and global minimum integration are separate.
+- MixedInverseEnergy and ShiftedMixedProductEnergy: actual nonnegative signed energy of the mixed product [(a+D)^α−a^α][(b+D)^β−b^β], D=distance², a,b≥0, α,β∈[1/2,1]. Requires explicitly the six squared/quartic product integrabilities, zero signed D energy and nonnegative signed D² energy. All positive integral representations and Fubini are proved. Bounded centered law discharge is in BoundedMixedShiftedEnergy; global minimum integration is separate.
 - StarRadialVolumeMoment: genuine unit-contained closed star-shaped body with nonzero volume gives μ(K)=∫ρ^d dσ (real masses) and normalized quadratic moment (∫ρ^(d+2)dσ / μ.real K) times the unit-ball quadratic moment, where σ is the actual ball-direction probability and ρ the maximal radial segment. The exact L1 mismatch/geometric stability identification is separate.
+
+- BoundedMixedShiftedEnergy: actual bounded centroid-zero probability laws in d≥2, a,b≥0 and p,q∈[1,2], have all three signed pair-energy signs (low F,G nonpositive; product FG nonnegative) with no remaining integrability or second/quartic energy assumption.
+- ShiftedScaledBallCurvature: actual arbitrary positive-radius normalized-ball radial potential, continuity and exact scaling; full low concavity and mixed-product convexity in squared radius for d≥2, a,b≥0 and α,β∈[1/2,1], without residual curvature or integration assumptions.
 
 The shifted/mixed observable family and sharp geometric stability steps are under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 

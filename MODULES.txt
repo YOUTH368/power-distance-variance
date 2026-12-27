@@ -82,3 +82,5 @@ ShiftedProductScalar
 MixedInverseEnergy
 ShiftedMixedProductEnergy
 StarRadialVolumeMoment
+BoundedMixedShiftedEnergy
+ShiftedScaledBallCurvature
