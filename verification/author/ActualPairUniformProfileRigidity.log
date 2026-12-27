@@ -1,0 +1,6 @@
+'PowerDistance.actualShiftedHausdorff_uniform_profile_rigidity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PowerDistance.actualShiftedSymmetricHausdorff_uniform_profile_rigidity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

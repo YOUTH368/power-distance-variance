@@ -1,0 +1,2 @@
+'PowerDistance.actualMixtureDeficit_dirac_polarize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.exists_commonMixturePairRelativeVolumeWitness' depends on axioms: [propext, Classical.choice, Quot.sound]

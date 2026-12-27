@@ -1,0 +1,4 @@
+'SharpMomentGeometry.uniformlyLipschitz_L2_continuous_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpMomentGeometry.boundedConcave_L2_haar_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

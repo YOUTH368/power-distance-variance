@@ -1,0 +1,5 @@
+'PowerDistance.shiftedMixtureCovariance_dirac_polarize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.diracPairIntegral_polarize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairObservableCovariance_comm_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedMixedLocalFactor_comm_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedMixtureLocalFactor_dirac_polarize' depends on axioms: [propext, Classical.choice, Quot.sound]

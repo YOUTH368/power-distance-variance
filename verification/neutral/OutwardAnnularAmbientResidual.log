@@ -1,0 +1,4 @@
+'OutwardTopGraph.axisAnnularResidual_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.actual_outward_annular_moment_residual_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
