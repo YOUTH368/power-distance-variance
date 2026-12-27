@@ -1,0 +1,3 @@
+'PowerDistance.actualUnitBallEnergy_bound_of_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedBallObservable_uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.unitBallPairMoment_le_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **112 independently strictly replayed Lean modules (469 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **114 independently strictly replayed Lean modules (473 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -112,6 +112,10 @@ This release has **112 independently strictly replayed Lean modules (469 named a
 
 - UniformUnitBallResidual and UniformShiftedUnitResidual: actual single and product shell potential errors bounded by εG uniformly over compact shift/exponent parameter families, with continuous boundary factors. All analytic assumptions in the generic shell residual lemma are discharged for the actual family.
 - ActualUnitBallRelativeVolume: true unit-radius equal-volume star-body moment lower bound G≥(4/d−4ε)δ² in sufficiently thin concentric shells, deduced by exact scaling of volume, mismatch and second moment.
+
+- ActualShiftedRelativeVolumeLower: for the actual fixed shifted-pair covariance on closed centered star bodies of unit-ball volume near that ball, Δ≥(4k/d−ε)δ² once k>0, with k the actual boundary derivative factor. No analytic residual premise; positivity and matching saturation remain separate.
+
+- UniformShiftedCovarianceBounds: actual uniform bounded-kernel mismatch energy estimate, bounded shifted observables on compact distance intervals, and normalized unit-ball moment bound; used to discharge uniform estimates in the compact-parameter covariance expansion.
 
 The two sharp stability laws and saturation witnesses remain under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 

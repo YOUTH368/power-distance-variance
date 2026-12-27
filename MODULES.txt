@@ -119,3 +119,5 @@ UniformMixedBoundaryTaylor
 UniformUnitBallResidual
 UniformShiftedUnitResidual
 ActualUnitBallRelativeVolume
+ActualShiftedRelativeVolumeLower
+UniformShiftedCovarianceBounds
