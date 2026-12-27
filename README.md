@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **106 independently strictly replayed Lean modules (457 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **109 independently strictly replayed Lean modules (462 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -106,6 +106,9 @@ This release has **106 independently strictly replayed Lean modules (457 named a
 - ActualUnitBallMismatchBounds and ActualShiftedLocalExpansion: actual uniform signed-energy mismatch bounds, the normalized quadratic moment gap controls mismatch squared, and the true fixed-pair covariance expansion C_K−C_B=kG+E+o(G), uniformly over sufficiently thin equal-volume concentric shells. The boundary coefficient k and the three-term correction E are the actual derivative integrals and signed pair energies; no residual differentiability or integrability premise.
 - ShiftedDerivativeParamContinuity and MixedDerivativeParamContinuity: joint parameter continuity of normalized derivative integrals on compact bounded shift, exponent and radial boxes, also for generic first-countable parameter spaces.
 - StrictGaussianEnergy and StrictShiftedEnergy: strict positive Gaussian signed energy for distinct probability measures, from characteristic-function uniqueness, and strict negative shifted power energy for distinct bounded probability laws, nonnegative shifts, physical exponent 0<p<2. The p=2 endpoint is not included.
+
+- ActualShiftedLocalLower: actual nonnegative signed-energy correction for bounded centroid-zero laws and covariance lower Δ≥(k−ε)G on sufficiently thin equal-volume centered shells; positivity of k and the sharp saturation laws are separate.
+- UniformBoundaryTaylor and UniformMixedBoundaryTaylor: true uniform first-order Taylor residual for normalized ball single and mixed potentials over arbitrary compact metric parameter families, nonnegative shifts, physical powers in [1,2], any positive fixed ball radius, d≥2.
 
 The two sharp stability laws and saturation witnesses remain under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 

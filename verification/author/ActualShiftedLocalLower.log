@@ -1,0 +1,2 @@
+'PowerDistance.shiftedMixedEnergyCorrection_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualShiftedLocalCovariance_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

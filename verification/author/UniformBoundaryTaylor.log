@@ -1,0 +1,2 @@
+'PowerDistance.uniform_boundary_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedBall_uniform_boundary_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
