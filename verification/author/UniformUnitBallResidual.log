@@ -1,0 +1,2 @@
+'PowerDistance.uniform_sqTaylor_of_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualUnitBallPotential_residual_of_sqTaylor' depends on axioms: [propext, Classical.choice, Quot.sound]

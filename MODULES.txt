@@ -116,3 +116,6 @@ StrictShiftedEnergy
 ActualShiftedLocalLower
 UniformBoundaryTaylor
 UniformMixedBoundaryTaylor
+UniformUnitBallResidual
+UniformShiftedUnitResidual
+ActualUnitBallRelativeVolume

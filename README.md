@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **109 independently strictly replayed Lean modules (462 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **112 independently strictly replayed Lean modules (469 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -109,6 +109,9 @@ This release has **109 independently strictly replayed Lean modules (462 named a
 
 - ActualShiftedLocalLower: actual nonnegative signed-energy correction for bounded centroid-zero laws and covariance lower Δ≥(k−ε)G on sufficiently thin equal-volume centered shells; positivity of k and the sharp saturation laws are separate.
 - UniformBoundaryTaylor and UniformMixedBoundaryTaylor: true uniform first-order Taylor residual for normalized ball single and mixed potentials over arbitrary compact metric parameter families, nonnegative shifts, physical powers in [1,2], any positive fixed ball radius, d≥2.
+
+- UniformUnitBallResidual and UniformShiftedUnitResidual: actual single and product shell potential errors bounded by εG uniformly over compact shift/exponent parameter families, with continuous boundary factors. All analytic assumptions in the generic shell residual lemma are discharged for the actual family.
+- ActualUnitBallRelativeVolume: true unit-radius equal-volume star-body moment lower bound G≥(4/d−4ε)δ² in sufficiently thin concentric shells, deduced by exact scaling of volume, mismatch and second moment.
 
 The two sharp stability laws and saturation witnesses remain under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 
