@@ -1,0 +1,3 @@
+'PowerDistance.normalizedVolume_norm_bound_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.normalizedVolume_second_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualUnitBallPotential_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
