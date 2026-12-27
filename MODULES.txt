@@ -122,3 +122,4 @@ ActualUnitBallRelativeVolume
 ActualShiftedRelativeVolumeLower
 UniformShiftedCovarianceBounds
 UniformShiftedCovarianceExpansion
+ActualSharpWitnessTransfer

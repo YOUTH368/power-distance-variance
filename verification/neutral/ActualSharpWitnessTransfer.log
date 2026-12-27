@@ -1,0 +1,5 @@
+'PowerDistance.actualShiftedMixedCorrection_uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.sharpWitness_quotient_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualShifted_covariance_sharpWitness_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
