@@ -1,0 +1,2 @@
+'PowerDistance.angular_odd_under_isometry_mean_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.angular_near_identity_weak_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]

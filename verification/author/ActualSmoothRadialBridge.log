@@ -1,0 +1,4 @@
+'PowerDistance.smoothPerturbationRadius_eq_twice_starRayLength' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PowerDistance.smoothPerturbationHalfBody_volume_moment' depends on axioms: [propext, Classical.choice, Quot.sound]

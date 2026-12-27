@@ -1,0 +1,4 @@
+'PowerDistance.starBody_restrict_direction_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.starBody_normalized_direction_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.normalizedVolume_direction_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.normalizedDilation_direction_density' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'PowerDistance.angularDensityEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.normalizedDilation_direction_energy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

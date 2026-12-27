@@ -1,0 +1,4 @@
+'PowerDistance.shiftedMixtureEffectiveKernel_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedEffectivePairKernel_cross_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedEffectivePairKernel_energy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedMixtureEnergyCorrection_eq_effective' depends on axioms: [propext, Classical.choice, Quot.sound]

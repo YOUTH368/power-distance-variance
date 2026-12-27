@@ -1,0 +1,1 @@
+'PowerDistance.angular_near_identity_pair_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'PowerDistance.angularSmoothSign_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.angularSmoothSign_abs_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.angularSmoothSign_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.angularSmoothSign_integral_abs_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.exists_smoothAngularSign_approx' depends on axioms: [propext, Classical.choice, Quot.sound]

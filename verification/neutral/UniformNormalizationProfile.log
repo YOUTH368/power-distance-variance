@@ -1,0 +1,1 @@
+'PowerDistance.normalize_uniform_first_order' depends on axioms: [propext, Classical.choice, Quot.sound]

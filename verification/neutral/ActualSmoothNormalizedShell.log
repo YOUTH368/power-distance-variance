@@ -1,0 +1,2 @@
+'PowerDistance.normalized_star_shell_of_density_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actual_smoothNormalized_shell_shrinking' depends on axioms: [propext, Classical.choice, Quot.sound]

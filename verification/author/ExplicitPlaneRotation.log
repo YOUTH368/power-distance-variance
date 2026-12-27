@@ -1,0 +1,5 @@
+'PowerDistance.angularPlaneRotationMap_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.angularPlaneRotationMap_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.angularPlaneRotationIso_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.angularPlaneRotationIso_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.exists_orthogonal_unit_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

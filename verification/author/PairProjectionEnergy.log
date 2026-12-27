@@ -1,0 +1,4 @@
+'PowerDistance.dist_rayDirection_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.norm_rayDirection_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.boundedPairProjection_cross_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.boundedPairProjection_energy_close' depends on axioms: [propext, Classical.choice, Quot.sound]
