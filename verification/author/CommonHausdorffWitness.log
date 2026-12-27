@@ -1,0 +1,2 @@
+'PowerDistance.exists_commonShiftedHausdorffWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.exists_commonShiftedSymmetricHausdorffWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
