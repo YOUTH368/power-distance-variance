@@ -1,0 +1,5 @@
+'PowerDistance.ballDirectionProb_norm_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.starRadial_relativeVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.starRayLength_inter_ball_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.unitBallProb_smallBall_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.starRadial_mismatch_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

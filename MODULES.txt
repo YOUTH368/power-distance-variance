@@ -84,3 +84,9 @@ ShiftedMixedProductEnergy
 StarRadialVolumeMoment
 BoundedMixedShiftedEnergy
 ShiftedScaledBallCurvature
+ObservableRadiusComparison
+ObservableCovarianceDilation
+ShiftedCovarianceMomentMatched
+StarRadialMismatch
+BoundedStarRadiusLaw
+ShiftedCovarianceStarMinimum

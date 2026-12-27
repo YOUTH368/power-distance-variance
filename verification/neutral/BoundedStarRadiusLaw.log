@@ -1,0 +1,2 @@
+'PowerDistance.RadiusLaw_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.bounded_closedStarBody_radius_law' depends on axioms: [propext, Classical.choice, Quot.sound]

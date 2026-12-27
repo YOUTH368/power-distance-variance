@@ -1,0 +1,1 @@
+'PowerDistance.shiftedCovariance_momentMatched' depends on axioms: [propext, Classical.choice, Quot.sound]
