@@ -1,0 +1,4 @@
+'PowerDistance.shiftedMixedProduct_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedFTCProduct_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedFTCProduct_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedMixedProduct_energy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]

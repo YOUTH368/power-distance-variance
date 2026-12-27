@@ -1,0 +1,5 @@
+'PowerDistance.mixedInverse_scalar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.mixedInversePair_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.feynmanBetaPair_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.feynmanBetaPair_fiber_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.mixedInversePair_energy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]

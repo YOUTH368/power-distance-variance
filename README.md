@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **72 independently strictly replayed Lean modules (359 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **75 independently strictly replayed Lean modules (369 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -62,7 +62,7 @@ This release has **72 independently strictly replayed Lean modules (359 named ax
 - EvenIntervalCurvature: actual centered-interval average of any global even C³ function, as a function of squared radius u≥0, is convex if the third derivative is nonnegative on the nonnegative half-line and concave for the opposite sign. The first derivative at zero is separately proved zero for even functions. Taylor identity, integrability, finite weighted Fubini, and Jensen are all proved. Shifted-product derivative signs and higher-dimensional transverse integration remain to be connected.
 
 - ShiftedSliceDerivatives: actual ordinary derivatives through order three for the shifted single-power transverse slice b>0, p∈[1/2,1], and third derivative nonpositive on x≥0; the constant subtracted does not affect derivatives.
-- FeynmanScalar and StieltjesScalar: actual positive scalar Feynman gamma/beta integral identity with joint integrability proved for positive inputs and exponents; actual Stieltjes scaling, convergence and positive normalization for 0<q<1. The signed mixed-product integral representation is not yet assembled.
+- FeynmanScalar and StieltjesScalar: actual positive scalar Feynman gamma/beta integral identity with joint integrability proved for positive inputs and exponents; actual Stieltjes scaling, convergence and positive normalization for 0<q<1. The signed mixed-product integral representation is in ShiftedMixedProductEnergy.
 - RadialMomentTaylor: exact local real-power quadratic Taylor coefficient q(q−1)/2 with an arbitrary error ε(x−1)² uniformly in a sufficiently small neighborhood of 1. The relative-volume sharp law still needs its geometric and analytic integration.
 
 - ShiftedMixedSliceSign: actual even C³ transverse slices and exact nonnegative third derivative for products of two centered shifted powers, a,b≥0, common transverse C>0, p,q∈[1/2,1], x≥0. The centered interval and full transverse ball integrations are still separate at this endpoint.
@@ -75,7 +75,10 @@ This release has **72 independently strictly replayed Lean modules (359 named ax
 
 - ShiftedAxialBallCurvature and ShiftedAmbientBallCurvature: actual transverse integration and exact ambient unnormalized unit-ball Haar potentials, concave for shifted low observable and convex for mixed shifted product in squared radius, all finite-dimensional real inner-product spaces d≥2, a,b≥0, exponents α,β∈[1/2,1]. The exceptional transverse zero point and boundary are treated exactly. No curvature hypothesis remains.
 - ActualBallScaleCovariance: genuine covariance for shifted positive powers of pair-distance squared on normalized positive-radius centered balls is strictly increasing in squared radius, for d≥1 and arbitrary positive exponents and nonnegative shifts. Nonconstant actual squared-distance law and unequal independent-copy event are proved.
-- ShiftedProductScalar: exact FTC positive two-parameter integral representation for the scalar product of shifted powers centered at zero, with integrability and endpoints for a,b,z≥0 and α,β∈(0,1]. Mixed signed-energy combination remains a separate endpoint.
+- ShiftedProductScalar: exact FTC positive two-parameter integral representation for the scalar product of shifted powers centered at zero, with integrability and endpoints for a,b,z≥0 and α,β∈(0,1]. The actual mixed signed-energy combination is in ShiftedMixedProductEnergy.
+
+- MixedInverseEnergy and ShiftedMixedProductEnergy: actual nonnegative signed energy of the mixed product [(a+D)^α−a^α][(b+D)^β−b^β], D=distance², a,b≥0, α,β∈[1/2,1]. Requires explicitly the six squared/quartic product integrabilities, zero signed D energy and nonnegative signed D² energy. All positive integral representations and Fubini are proved. Bounded centered law discharge and global minimum integration are separate.
+- StarRadialVolumeMoment: genuine unit-contained closed star-shaped body with nonzero volume gives μ(K)=∫ρ^d dσ (real masses) and normalized quadratic moment (∫ρ^(d+2)dσ / μ.real K) times the unit-ball quadratic moment, where σ is the actual ball-direction probability and ρ the maximal radial segment. The exact L1 mismatch/geometric stability identification is separate.
 
 The shifted/mixed observable family and sharp geometric stability steps are under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 
