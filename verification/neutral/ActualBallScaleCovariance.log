@@ -1,0 +1,7 @@
+'PowerDistance.shiftedBallObservable_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.boundedLaws_pairObservable_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.powerUnitBall_squaredDistance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.powerUnitBall_squaredDistance_unequal_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairObservableMoment_ball_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedCovariance_ball_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedCovariance_normalizedBall_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

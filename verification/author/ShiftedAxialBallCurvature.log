@@ -1,0 +1,8 @@
+'PowerDistance.axialBallKernelPotential_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.axialBallKernelPotential_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.axialShiftedKernel_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.axialMixedKernel_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.axialShiftedSlice_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.axialMixedSlice_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.axialShiftedBall_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.axialMixedBall_convex' depends on axioms: [propext, Classical.choice, Quot.sound]

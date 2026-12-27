@@ -75,3 +75,7 @@ RelativeVolumeMoment
 InversePowerEnergy
 AxialBallTransverse
 BoundedShiftedKernelSigns
+ShiftedAxialBallCurvature
+ShiftedAmbientBallCurvature
+ActualBallScaleCovariance
+ShiftedProductScalar

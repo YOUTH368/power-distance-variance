@@ -1,0 +1,4 @@
+'PowerDistance.shiftedFTC_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedFTC_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedFTC_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedIncrement_nonneg_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

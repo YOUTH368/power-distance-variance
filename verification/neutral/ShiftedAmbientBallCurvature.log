@@ -1,0 +1,6 @@
+'PowerDistance.ambientBall_squaredKernel_eq_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedSquaredProfile_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.ambientShiftedBallPotential_eq_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.ambientMixedBallPotential_eq_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.ambientShiftedBallPotential_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.ambientMixedBallPotential_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
