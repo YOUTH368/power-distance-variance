@@ -1,0 +1,3 @@
+'OutwardTopGraph.actual_axis_disk_energy_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.actual_axis_calibrated_disk_energy_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OutwardTopGraph.axis_disk_energy_split' depends on axioms: [propext, Classical.choice, Quot.sound]

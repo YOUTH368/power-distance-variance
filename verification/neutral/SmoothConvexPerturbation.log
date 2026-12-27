@@ -1,0 +1,2 @@
+'PowerDistance.convexOn_small_smooth_normSq_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.small_smooth_normSq_perturbation_convex' depends on axioms: [propext, Classical.choice, Quot.sound]

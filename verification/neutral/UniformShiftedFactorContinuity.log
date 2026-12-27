@@ -1,0 +1,4 @@
+'PowerDistance.shiftedMixedLocalFactor_continuousOn_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedMixedEnergyCorrection_continuousOn_param' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

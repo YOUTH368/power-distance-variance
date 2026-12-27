@@ -1,0 +1,4 @@
+'PowerDistance.shiftedBallObservable_continuousOn_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedPairCross_continuousOn_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.mixedPairCross_continuousOn_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.bounded_cross_distance_ae_four' depends on axioms: [propext, Classical.choice, Quot.sound]

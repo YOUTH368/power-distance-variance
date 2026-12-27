@@ -1,0 +1,5 @@
+'PowerDistance.shiftedPairGeometry_shell_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualShiftedHausdorff_profile_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualShiftedSymmetricHausdorff_profile_rigidity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

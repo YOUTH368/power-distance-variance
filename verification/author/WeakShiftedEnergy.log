@@ -1,0 +1,4 @@
+'PowerDistance.clippedRadialKernel_integral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairObservableCross_weak_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairObservableEnergy_weak_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedEnergy_weak_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]

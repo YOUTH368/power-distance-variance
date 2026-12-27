@@ -1,0 +1,5 @@
+'SharpMomentGeometry.geometry_moment_optimal_no_inward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.geometry_moment_optimal_outward_axis_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentGeometry.geometry_moment_optimal_profile_rigidity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'PowerDistance.actualShiftedMixtureHausdorffWitness_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualShiftedMixtureHausdorffWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualShiftedMixtureSymmetricHausdorffWitness' depends on axioms: [propext, Classical.choice, Quot.sound]

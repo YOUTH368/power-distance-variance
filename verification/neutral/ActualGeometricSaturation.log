@@ -1,0 +1,3 @@
+'PowerDistance.geometryMomentRatio_eventual_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.geometrySymmetricMomentRatio_eventual_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualGeometricSaturation_of_shell_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

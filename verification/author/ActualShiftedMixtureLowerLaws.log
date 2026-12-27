@@ -1,0 +1,4 @@
+'PowerDistance.actualShiftedMixtureRelativeVolumeLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualShiftedMixtureHausdorffLower_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualShiftedMixtureHausdorffLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualShiftedMixtureSymmetricHausdorffLower' depends on axioms: [propext, Classical.choice, Quot.sound]

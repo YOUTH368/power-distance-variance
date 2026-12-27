@@ -82,3 +82,8 @@ SymmetricConeDiff
 SymmetricConeMoments
 SymmetricAmbientReverse
 SymmetricCalibratedRawWitness
+OutwardRadialResidual
+OutwardAngularResidual
+OutwardProductResidual
+OutwardAmbientResidual
+SymmetricProductHalfDefect

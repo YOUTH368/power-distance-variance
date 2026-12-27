@@ -1,0 +1,5 @@
+'PowerDistance.bounded_projection_secondMoment_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.projection_secondMoment_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.bounded_quarticEnergy_zero_iff_projected_secondMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

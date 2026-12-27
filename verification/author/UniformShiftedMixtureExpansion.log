@@ -1,0 +1,6 @@
+'PowerDistance.shiftParams_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedMixture_factor_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedMixture_correction_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedMixture_uniform_pair_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualShiftedMixtureLocalExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedMixtureEnergyCorrection_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]

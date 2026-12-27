@@ -1,0 +1,3 @@
+'PowerDistance.finite_smul_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairObservableCross_smul_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairObservableEnergy_common_smul' depends on axioms: [propext, Classical.choice, Quot.sound]

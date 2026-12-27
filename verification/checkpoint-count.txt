@@ -1,6 +1,6 @@
-Modules: 210
-Checkpoints: 777
-New-project modules: 126
-New-project checkpoints: 499
-Reused modules: 84
-Reused checkpoints: 278
+Modules: 240
+Checkpoints: 849
+New-project modules: 151
+New-project checkpoints: 561
+Reused modules: 89
+Reused checkpoints: 288
