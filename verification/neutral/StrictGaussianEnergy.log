@@ -1,0 +1,3 @@
+'PowerDistance.charFun_real_imag_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.gaussianCos_signedEnergy_charFun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.gaussianNorm_signedEnergy_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

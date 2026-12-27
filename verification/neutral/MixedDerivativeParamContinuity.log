@@ -1,0 +1,4 @@
+'PowerDistance.mixedBoundaryDeriv_continuousOn_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedSquaredProfile_uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.mixedBoundaryDeriv_uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.scaledMixedDerivative_continuousOn_param' depends on axioms: [propext, Classical.choice, Quot.sound]

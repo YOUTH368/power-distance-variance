@@ -107,3 +107,9 @@ ActualUnitBallPotentialResidual
 ShiftedCovarianceGlobalDeficit
 ShiftedMixtureGlobalDeficit
 ShiftedUnitBallResidual
+ActualUnitBallMismatchBounds
+ActualShiftedLocalExpansion
+ShiftedDerivativeParamContinuity
+MixedDerivativeParamContinuity
+StrictGaussianEnergy
+StrictShiftedEnergy

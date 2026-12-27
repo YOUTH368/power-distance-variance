@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **100 independently strictly replayed Lean modules (438 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **106 independently strictly replayed Lean modules (457 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -102,6 +102,10 @@ This release has **100 independently strictly replayed Lean modules (438 named a
 - ShiftedScaleLowerGrowth, ScaleCovarianceLowerGrowth and ActualBallCovarianceLowerGrowth: actual positive normalized ball covariance and C(n)≥(n/m)C(m) for n≥m>0 squared radii, nonnegative shifts, squared-distance exponents s,t∈(0,1], s+t≥1, positive dimension. All nondegeneracy and integrability proved.
 - ShiftedCovarianceGlobalDeficit and ShiftedMixtureGlobalDeficit: actual quantitative moment deficit bound C_K−C_B≥C_B(Q_K/Q_B−1) for each shifted pair and the analogous V_K−V_B≥V_B(Q_K/Q_B−1) for any finite nonzero positive compact parameter mixture, with C_B>0 or V_B>0. Same geometric assumptions as the global minimum theorem, no residual curvature or energy hypothesis. This lower bound is not asserted sharp.
 - ActualUnitBallPotentialResidual and ShiftedUnitBallResidual: true normalized pair potential residual |R|≤εG for small equal-volume concentric shells around the unit ball, G the actual normalized quadratic moment gap. Generic continuous radial potential version and specific shifted low/mixed product version with actual derivative integrals; all integrability and radial identity/derivative assumptions discharged in the specific family, d≥2.
+
+- ActualUnitBallMismatchBounds and ActualShiftedLocalExpansion: actual uniform signed-energy mismatch bounds, the normalized quadratic moment gap controls mismatch squared, and the true fixed-pair covariance expansion C_K−C_B=kG+E+o(G), uniformly over sufficiently thin equal-volume concentric shells. The boundary coefficient k and the three-term correction E are the actual derivative integrals and signed pair energies; no residual differentiability or integrability premise.
+- ShiftedDerivativeParamContinuity and MixedDerivativeParamContinuity: joint parameter continuity of normalized derivative integrals on compact bounded shift, exponent and radial boxes, also for generic first-countable parameter spaces.
+- StrictGaussianEnergy and StrictShiftedEnergy: strict positive Gaussian signed energy for distinct probability measures, from characteristic-function uniqueness, and strict negative shifted power energy for distinct bounded probability laws, nonnegative shifts, physical exponent 0<p<2. The p=2 endpoint is not included.
 
 The two sharp stability laws and saturation witnesses remain under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 
