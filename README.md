@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **56 independently strictly replayed Lean modules (281 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **61 independently strictly replayed Lean modules (308 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -60,6 +60,12 @@ This release has **56 independently strictly replayed Lean modules (281 named ax
 - NormalizedPairMismatch: actual |E|≤4Cδ² for normalized equal-positive-finite-volume restrictions of measurable sets, δ the one-sided relative mismatch mass. Integrability and almost-everywhere kernel bound on the normalized union product are explicit hypotheses.
 
 - EvenIntervalCurvature: actual centered-interval average of any global even C³ function, as a function of squared radius u≥0, is convex if the third derivative is nonnegative on the nonnegative half-line and concave for the opposite sign. The first derivative at zero is separately proved zero for even functions. Taylor identity, integrability, finite weighted Fubini, and Jensen are all proved. Shifted-product derivative signs and higher-dimensional transverse integration remain to be connected.
+
+- ShiftedSliceDerivatives: actual ordinary derivatives through order three for the shifted single-power transverse slice b>0, p∈[1/2,1], and third derivative nonpositive on x≥0; the constant subtracted does not affect derivatives.
+- FeynmanScalar and StieltjesScalar: actual positive scalar Feynman gamma/beta integral identity with joint integrability proved for positive inputs and exponents; actual Stieltjes scaling, convergence and positive normalization for 0<q<1. The signed mixed-product integral representation is not yet assembled.
+- RadialMomentTaylor: exact local real-power quadratic Taylor coefficient q(q−1)/2 with an arbitrary error ε(x−1)² uniformly in a sufficiently small neighborhood of 1. The relative-volume sharp law still needs its geometric and analytic integration.
+
+- ShiftedMixedSliceSign: actual even C³ transverse slices and exact nonnegative third derivative for products of two centered shifted powers, a,b≥0, common transverse C>0, p,q∈[1/2,1], x≥0. The centered interval and full transverse ball integrations are still separate at this endpoint.
 
 The shifted/mixed observable family and sharp geometric stability steps are under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 

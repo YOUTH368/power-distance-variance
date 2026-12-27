@@ -63,3 +63,8 @@ EvenTruncatedTaylor
 WeightedTruncatedMean
 NormalizedPairMismatch
 EvenIntervalCurvature
+ShiftedSliceDerivatives
+FeynmanScalar
+RadialMomentTaylor
+StieltjesScalar
+ShiftedMixedSliceSign

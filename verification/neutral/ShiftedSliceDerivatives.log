@@ -1,0 +1,7 @@
+'PowerDistance.shiftedSlice_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedD1_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedD2_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedSlice_iteratedDeriv_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedD2_factored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedD3_factored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedSlice_third_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]

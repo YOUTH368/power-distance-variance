@@ -1,0 +1,6 @@
+'PowerDistance.gammaKernel_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.gammaKernel_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.betaWeight_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.gammaMix_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.gammaMix_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.positiveFeynman' depends on axioms: [propext, Classical.choice, Quot.sound]
