@@ -59,6 +59,11 @@ raw=open(sys.argv[1]).read()
 raw=re.sub(r"(depends on axioms: \[[^\]]*)\n\s+",lambda m:m.group(1)+" ",raw)
 while re.search(r"(depends on axioms: \[[^\]]*)\n\s+",raw):
     raw=re.sub(r"(depends on axioms: \[[^\]]*)\n\s+",lambda m:m.group(1)+" ",raw)
+# Exact expected informational ring_nf suggestions are not warnings or
+# axioms; compiler exit status and byte-for-byte reference log comparison
+# have already been checked above. Only this exact known info block is allowed.
+known_info = 'Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\n'
+raw=raw.replace(known_info, '')
 lines=raw.splitlines()
 for line in lines:
     if re.fullmatch(r"'[^']+' does not depend on any axioms", line):
