@@ -1,0 +1,2 @@
+'PowerDistance.actualUnitBallMismatchEnergy_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.actualUnitBallMismatch_projectedMean_equal' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,61 @@
+/- SPDX-License-Identifier: MIT -/
+import RelativeVolumeAmplitudeConverse
+import ActualRelativeVolumeAmplitude
+import ActualMixtureRelativeVolumeSaturation
+import ActualUnitRadialAngularLaw
+set_option warningAsError true
+namespace PowerDistance
+noncomputable section
+open MeasureTheory Metric Set Filter Real ConvexDistancePolar SharpMomentGeometry
+open scoped Topology ENNReal
+variable {E:Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
+  [MeasurableSpace E] [BorelSpace E]
+
+/-- The converse: actual amplitude saturation forces sharp radial moment saturation. -/
+theorem actualMixtureRelativeVolume_amplitude_converse
+    (hd:2≤Module.finrank ℝ E)
+    {ι:Type*} {l:Filter ι} (K:ι→Set E)
+    (hAdm:∀ᶠ i in l,IsClosed (K i) ∧ 0∈K i ∧ StarConvex ℝ 0 (K i) ∧
+      (volume:Measure E) (K i)=volume (closedBall (0:E) 1) )
+    (hShell:∀ h>0,∀ᶠ i in l,closedBall (0:E) (1-h)⊆K i ∧ K i⊆closedBall (0:E) (1+h))
+    (hPos:∀ᶠ i in l,0<geometryMismatch (K i))
+    (hAmp:Tendsto (fun i=>∫ u:E,(|unitRadialSignedDefect (K i) u|-1)^2
+      ∂(ballDirectionProb:Measure E)) l (𝓝 0)) :
+    Tendsto (fun i=>geometryQuadraticRadialDefect (K i)/(geometryMismatch (K i))^2) l
+      (𝓝 (4/(Module.finrank ℝ E:ℝ))) := by
+  let σ:Measure E:=ballDirectionProb
+  let d:ℝ:=Module.finrank ℝ E
+  let g:=fun i=>unitRadialProfile (K i)
+  have hd0:0<d := by dsimp [d];exact_mod_cast (show 0<Module.finrank ℝ E by omega)
+  have hd1:0<Module.finrank ℝ E := by omega
+  have hData:∀ᶠ i in l,Integrable (g i) σ ∧ Integrable (fun x=>(g i x)^(1+2/d)) σ ∧
+      Integrable (fun x=>(g i x-1)^2) σ ∧ (∫ x,g i x∂σ)=1 ∧
+      geometryMismatch (K i)=(∫ x,|g i x-1|∂σ)/2 ∧
+      geometryQuadraticRadialDefect (K i)=(d/(d+2))*((∫ x,(g i x)^(1+2/d)∂σ)-1) := by
+    filter_upwards [hAdm,hShell 1 zero_lt_one] with i ha hs
+    have hSub : K i⊆closedBall (0:E) 2 := hs.2.trans (closedBall_subset_closedBall (by norm_num))
+    exact (actual_unitRadialProfile_data (K i) ha.1 ha.2.1 ha.2.2.1 hSub ha.2.2.2 hd1).2.2
+  have hClose : ∀ ρ>0,∀ᶠ i in l,∀ᵐ x∂σ,|g i x-1|<ρ := by
+    intro ρ hρ
+    obtain ⟨h,hh,hh1,hC⟩ := actual_unitRadialProfile_shell_closeness (E:=E) hd1 hρ
+    filter_upwards [hAdm,hShell h hh] with i ha hs
+    exact hC (K i) ha.1 ha.2.1 ha.2.2.1 ha.2.2.2 hs.1 hs.2
+  have hP : ∀ᶠ i in l,0<(∫ x,|g i x-1|∂σ)/2 := by
+    filter_upwards [hPos,hData] with i hp hdata
+    rwa [←hdata.2.2.2.2.1]
+  have hAmp' : Tendsto (fun i=>∫ x,(|(g i x-1)/(∫ y,|g i y-1|∂σ)|-1)^2∂σ) l (𝓝 0) := by
+    apply hAmp.congr'
+    filter_upwards [hData] with i hdata
+    have hδ : 2*geometryMismatch (K i)=(∫ x,|g i x-1|∂σ) := by
+      rw [hdata.2.2.2.2.1];ring
+    simp_rw [unitRadialSignedDefect,hδ]
+    rfl
+  have h := relativeVolume_radialAmplitude_converse σ d hd0 g
+    (hData.mono fun _ h=>⟨h.1,h.2.1,h.2.2.1,h.2.2.2.1⟩) hClose hP hAmp'
+  apply h.congr'
+  filter_upwards [hData] with i hdata
+  rw [hdata.2.2.2.2.1,hdata.2.2.2.2.2]
+
+#print axioms actualMixtureRelativeVolume_amplitude_converse
+end
+end PowerDistance

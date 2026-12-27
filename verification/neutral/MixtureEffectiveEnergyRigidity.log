@@ -1,0 +1,7 @@
+'PowerDistance.shiftedMixtureEffectiveKernel_energy_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedEffectivePairKernel_energy_eq_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedEffectivePairKernel_equalMean_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedEffectivePairKernel_equalMean_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedMixtureEffectiveKernel_equalMean_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

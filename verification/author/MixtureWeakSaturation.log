@@ -1,0 +1,4 @@
+'PowerDistance.clippedProjection_integral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.projectedMean_weak_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.weak_equal_projected_means' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedMixture_weak_saturation_active' depends on axioms: [propext, Classical.choice, Quot.sound]

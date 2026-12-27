@@ -1,0 +1,2 @@
+'PowerDistance.shiftedMixtureEffectiveKernel_pureTwo_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedMixture_weak_saturation_pureTwo' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'PowerDistance.boundedProbability_isCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.boundedProbability_ultrafilter_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedMixture_full_weak_saturation_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.full_weak_cancellation_energy_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

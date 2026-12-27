@@ -1,0 +1,5 @@
+'PowerDistance.boundedEqualProjectedMean_shiftedMixed_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.boundedEqualProjectedMean_shiftedObservable_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PowerDistance.shiftedBallFamilyMean_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
