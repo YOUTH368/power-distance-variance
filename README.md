@@ -4,7 +4,7 @@ A research project on the variance of powers of Euclidean distance between indep
 
 ## Verification status
 
-This release has **83 independently strictly replayed Lean modules (393 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
+This release has **86 independently strictly replayed Lean modules (399 named axiom checks), plus 9 historical dependency modules (94 checks)**. These are verified ingredients, not a formal proof of the entire geometric theorem.
 
 - PowerDistanceScalar: exact scalar derivative multiplier algebra, strict monotonicity and positivity of the leading coefficient under a positive variance premise.
 - PowerDistanceComparison: actual probability pair-power variance identity (with integrability premises), conditional comparisons under stated cross-moment and energy-sign hypotheses, and normalized scalar consequence.
@@ -86,6 +86,9 @@ This release has **83 independently strictly replayed Lean modules (393 named ax
 - ObservableRadiusComparison, ObservableCovarianceDilation and ShiftedCovarianceMomentMatched: actual mixed pair cross-moment/radius-law comparison and moment-matched covariance inequality, using the now established energy and curvature signs for a,b≥0,p,q∈[1,2].
 - BoundedStarRadiusLaw and **ShiftedCovarianceStarMinimum**: the actual global theorem for **arbitrary bounded closed positive-volume centroid-zero star-shaped bodies** in d≥2 and all nonnegative shifts a,b and p,q∈[1,2]. The positive-radius equal-volume centered ball minimizes the actual covariance of the two shifted distance observables; equality iff agreement almost everywhere with that ball. For bounded closed centered convex bodies, equality iff literal set equality. No unverified signed kernel, radial law or analytic curvature premise remains. This is the complete pair-covariance family, not yet the arbitrary positive parameter mixture or sharp local stability theorem.
 - StarRadialMismatch: actual unit-ball directional probability, radial volume for zero or positive masses, radial truncation under ball intersection, and exact equal-volume L1 identity ∫|ρ^d−a^d|=2μ_unit(K\B_a) for closed star sets contained in unit ball and matching ball radius 0<a≤1. The normalized relative-volume moment coefficient and upper witnesses are separate.
+
+- ActualRelativeVolumeMoment and ActualRelativeVolumeShell: all geometric integrability, mean, relative mismatch and normalized moment identities are proved for closed unit-contained equal-volume star bodies. Under sufficiently small concentric ball-shell proximity, the actual dimensionless second-moment deficit satisfies G≥(4/d−4ε)δ², d≥1, matching ball radius 0<a≤1, 0<ε≤1/d. No radial-density closeness hypothesis remains in the shell endpoint; this is a moment lower bound, not yet the covariance sharp lower/upper theorem.
+- ObservableMixture: exact variance identity for jointly measurable uniformly bounded observable families on a probability space and a finite parameter measure, expressed as the double integral of actual centered covariances. Integrability and all Fubini steps are proved, compact shifted-family specialization separate.
 
 The arbitrary positive mixture extension and sharp geometric stability steps are under development; no claim of full Lean verification, historical priority or journal acceptance is made. The project is developed with AI assistance and uses independent exact-source machine replay, not peer review. Some exact prior p=1 radial-law dependencies are reused with provenance clearly separated; the previous p=1 result itself is not claimed as new.
 

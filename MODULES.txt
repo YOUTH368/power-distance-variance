@@ -90,3 +90,6 @@ ShiftedCovarianceMomentMatched
 StarRadialMismatch
 BoundedStarRadiusLaw
 ShiftedCovarianceStarMinimum
+ActualRelativeVolumeMoment
+ActualRelativeVolumeShell
+ObservableMixture
