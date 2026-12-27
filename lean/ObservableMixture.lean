@@ -69,6 +69,39 @@ theorem obsMix_variance (ρ : Measure X) [IsProbabilityMeasure ρ]
   simp only [hsquare]
   exact integral_integral_swap hHI
 
+theorem obsCov_integrable (ρ : Measure X) [IsProbabilityMeasure ρ]
+    (lam : Measure P) [IsFiniteMeasure lam] (F : X → P → ℝ)
+    (hm : Measurable (fun z : X×P => F z.1 z.2))
+    {C : ℝ} (hC : 0 ≤ C) (hb : ∀ x p, ‖F x p‖ ≤ C) :
+    Integrable (fun p : P×P => obsCov ρ F p.1 p.2) (lam.prod lam) := by
+  have hmeanM : Measurable (fun t => ∫ z, F z t ∂ρ) :=
+    (hm.comp measurable_swap).stronglyMeasurable.integral_prod_right'.measurable
+  have hmeanB (t : P) : ‖∫ z, F z t ∂ρ‖ ≤ C := by
+    calc
+      ‖∫ z, F z t ∂ρ‖ ≤ ∫ z, ‖F z t‖ ∂ρ := norm_integral_le_integral_norm _
+      _ ≤ ∫ _z : X, C ∂ρ := integral_mono
+        (bounded_measurable_integrable _ _ (hm.comp (measurable_id.prodMk measurable_const)) C (fun z => hb z t)).norm
+        (integrable_const C) fun z => hb z t
+      _ = C := by simp
+  have hu : Measurable (fun z : X×P => centeredObs ρ F z.1 z.2) :=
+    hm.sub (hmeanM.comp measurable_snd)
+  have hub (z : X) (t : P) : ‖centeredObs ρ F z t‖ ≤ 2*C := by
+    unfold centeredObs
+    exact (norm_sub_le _ _).trans (by linarith [hb z t,hmeanB t])
+  let H := fun z : X×(P×P) =>
+    centeredObs ρ F z.1 z.2.1 * centeredObs ρ F z.1 z.2.2
+  have hHm : Measurable H :=
+    (hu.comp (measurable_fst.prodMk (measurable_fst.comp measurable_snd))).mul
+      (hu.comp (measurable_fst.prodMk (measurable_snd.comp measurable_snd)))
+  have hHB (z : X×(P×P)) : ‖H z‖ ≤ (2*C)*(2*C) := by
+    unfold H
+    rw [norm_mul]
+    exact mul_le_mul (hub _ _) (hub _ _) (norm_nonneg _) (by positivity)
+  have hHI : Integrable H (ρ.prod (lam.prod lam)) :=
+    bounded_measurable_integrable _ _ hHm _ hHB
+  exact hHI.integral_prod_right
+
 #print axioms obsMix_variance
+#print axioms obsCov_integrable
 end
 end PowerDistance

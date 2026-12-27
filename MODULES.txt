@@ -93,3 +93,7 @@ ShiftedCovarianceStarMinimum
 ActualRelativeVolumeMoment
 ActualRelativeVolumeShell
 ObservableMixture
+LocalMomentIncrementControl
+ShiftedBoundaryDerivative
+ShiftedMixture
+ShiftedMixtureMinimum

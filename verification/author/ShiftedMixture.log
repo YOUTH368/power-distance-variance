@@ -1,0 +1,4 @@
+'PowerDistance.clippedFamily_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.clippedFamily_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedMixture_variance_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.shiftedMixture_covariance_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]

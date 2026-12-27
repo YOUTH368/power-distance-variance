@@ -1,0 +1,4 @@
+'PowerDistance.pairObservableLocalMoment_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerDistance.pairObservableLocalCovariance_lower_from_mismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
